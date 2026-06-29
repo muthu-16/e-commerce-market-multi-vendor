@@ -1,0 +1,33 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: linear-gradient(135deg, #f8fafc, #eef2ff); }
+button, select { font: inherit; }
+img { width: 100%; height: 220px; object-fit: cover; display: block; }
+
+.app-shell { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.hero {
+  background: linear-gradient(120deg, #4f46e5, #7c3aed);
+  color: white;
+  padding: 32px;
+  border-radius: 24px;
+  margin-bottom: 20px;
+}
+.eyebrow { text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.8rem; }
+.controls {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  margin-bottom: 20px; padding: 16px 20px; background: white; border-radius: 16px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+select { padding: 10px 12px; border-radius: 10px; border: 1px solid #cbd5e1; margin-left: 8px; }
+.cart-summary { display: flex; gap: 10px; align-items: center; }
+.cart-summary button, .card button { border: none; cursor: pointer; padding: 10px 14px; border-radius: 999px; background: #111827; color: white; }
+.message { background: #dcfce7; color: #166534; padding: 12px 16px; border-radius: 12px; margin-bottom: 16px; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.card { background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06); }
+.card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.vendor { color: #6366f1; font-weight: 700; margin: 0; }
+.meta { display: flex; justify-content: space-between; color: #475569; }
